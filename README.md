@@ -91,31 +91,52 @@ A full-stack movie ticket booking application inspired by BookMyShow, built usin
 ## 🔗 Repository
 
 [github.com/Shevendra77/BookMyShow](https://github.com/Shevendra77/BookMyShow)
-
 # 💳 Education Payment System (Microservices + Kafka + Razorpay)
 
-A scalable microservices-based payment system for education platforms, built with Spring Boot, Apache Kafka, and Razorpay integration.
+A scalable, microservices-based Education Payment System built using **Spring Boot, Java, Apache Kafka, MySQL, Docker, and Razorpay**.
+
+The project follows a modular microservices architecture with separate services for authentication, payment processing, and email notifications. It demonstrates event-driven communication, OAuth 2.0 authentication, JWT-based security configuration, and asynchronous payment notifications.
+
+## 🏗️ System Architecture
+
+<p align="center">
+  <img src="docs/architecture.svg" alt="Education Payment System Architecture" width="700">
+</p>
 
 ## 🚀 Key Features
 
-- 🏗️ Scalable microservices-based payment system using Spring Boot
-- 💳 Secure payment flow with Razorpay API integration
-- 📨 Event-driven architecture using Apache Kafka for asynchronous communication
-- 🧩 Modular design with separate PaymentService and NotificationService
-- 🗄️ MySQL for persistent storage of transactions and notification logs
+- 🏗️ Microservices-based architecture using Spring Boot
+- 🔐 Authentication using Google OAuth 2.0
+- 🔑 JWT-based authentication and security configuration
+- 💳 Secure payment workflow with Razorpay API integration
+- 📨 Event-driven architecture using Apache Kafka
+- 🧩 Modular services: AuthService, PaymentService, and NotificationService
+- 🗄️ Separate MySQL databases for each microservice
 - 📧 Email notification system integrated via SMTP (Gmail)
-- 🐳 Docker-based containerization for databases and services
+- 🐳 Docker-based infrastructure and database containerization
+- ⚙️ Environment variable-based configuration for sensitive credentials
 
 ## 🛠️ Tech Stack
 
-| Category | Technologies |
-|----------|-------------|
-| **Backend** | Java, Spring Boot |
-| **Messaging** | Apache Kafka |
-| **Payment** | Razorpay API |
-| **Database** | MySQL |
-| **Notifications** | SMTP (Gmail) |
-| **DevOps** | Docker |
+| Category            | Technologies                           |
+| ------------------- | -------------------------------------- |
+| **Backend**         | Java, Spring Boot                      |
+| **Security**        | Spring Security, Google OAuth 2.0, JWT |
+| **Messaging**       | Apache Kafka                           |
+| **Payment**         | Razorpay API                           |
+| **Database**        | MySQL, Spring Data JPA, Hibernate      |
+| **Notifications**   | SMTP (Gmail)                           |
+| **DevOps**          | Docker, Docker Compose                 |
+| **Build Tool**      | Maven                                  |
+| **Version Control** | Git, GitHub                            |
+
+## 🧩 Microservices
+
+| Service                 | Responsibility                                          | Port |
+| ----------------------- | ------------------------------------------------------- | ---- |
+| **AuthService**         | Google OAuth 2.0 and JWT-based authentication           | 8081 |
+| **PaymentService**      | Razorpay payment processing and Kafka event publishing | 8080 |
+| **NotificationService** | Kafka event consumption and email notifications        | 8082 |
 
 ## 🔗 Repository
 

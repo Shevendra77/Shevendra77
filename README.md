@@ -97,11 +97,7 @@ A scalable, microservices-based Education Payment System built using **Spring Bo
 
 The project follows a modular microservices architecture with separate services for authentication, payment processing, and email notifications. It demonstrates event-driven communication, OAuth 2.0 authentication, JWT-based security configuration, and asynchronous payment notifications.
 
-## 🏗️ System Architecture
 
-<p align="center">
-  <img src="docs/architecture.svg" alt="Education Payment System Architecture" width="700">
-</p>
 
 ## 🚀 Key Features
 

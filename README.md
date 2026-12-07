@@ -1,8 +1,15 @@
+<div align="center">
+  <img src="Neon%20Java%20Developer%20Portfolio%20Banner.png"
+       width="100%"
+       alt="Shevendra Singh Chandel - Java Backend Developer"/>
+</div>
+
+<br>
+
 <h1 align="center">Hi 👋, I'm Shevendra Singh Chandel</h1>
 
 <h3 align="center">
 Backend Java Developer | Spring Boot | REST APIs | Building Scalable Systems
-  
 </h3>
 
 <p align="center">

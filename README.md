@@ -9,8 +9,12 @@
 <h1 align="center">Hi 👋, I'm Shevendra Singh Chandel</h1>
 
 <h3 align="center">
-Backend Java Developer | Spring Boot | REST APIs | Building Scalable Systems
+  Java Backend Developer | Spring Boot | REST APIs | Microservices
 </h3>
+
+<p align="center">
+  Building scalable backend applications and solving real-world problems with Java.
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2500&pause=800&color=00C2FF&center=true&vCenter=true&width=650&lines=Java+Backend+Developer;Spring+Boot+%7C+REST+APIs;Problem+Solver;Open+to+Opportunities" />
@@ -18,12 +22,15 @@ Backend Java Developer | Spring Boot | REST APIs | Building Scalable Systems
 
 ---
 
-## 💼 About Me
+<h2>👨‍💻 About Me</h2>
 
-- Backend Developer specializing in **Java & Spring Boot**
-- Experience in building **REST APIs and database-driven applications**
-- Strong focus on **clean code, scalability, and performance**
-- Actively seeking **software engineering opportunities**
+- 🎓 B.Tech Computer Science Engineering student (2023–2027).
+- 💻 Aspiring Java Backend Developer.
+- 🌱 Currently learning Spring Boot, Microservices and System Design.
+- 🔭 Building backend projects using Java and Spring Boot.
+- 🧠 Interested in Data Structures, Algorithms and Problem Solving.
+- 🎯 Looking for Java Developer Internship and Fresher opportunities.
+- 📫 Reach me at: **shevendrachandel@gmail.com**
 
 ---
 <p align="center">
